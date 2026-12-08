@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Welcome to my GitHub profile — Katon Bagaskoro">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#150330"/>
+      <stop offset="0.42" stop-color="#4A1178"/>
+      <stop offset="0.72" stop-color="#B01B6E"/>
+      <stop offset="0.92" stop-color="#E8451E"/>
+      <stop offset="1" stop-color="#FF7A00"/>
+    </linearGradient>
+
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE59A" stop-opacity="0.9"/>
+      <stop offset="0.45" stop-color="#FF8A50" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FF2D75" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.40" stop-color="#E8E8E8"/>
+      <stop offset="0.50" stop-color="#8A8A8A"/>
+      <stop offset="0.56" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#B0B0B0"/>
+    </linearGradient>
+
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE9A0"/>
+      <stop offset="0.5" stop-color="#FFC23D"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+
+    <filter id="glw" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="goldglow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="b"/>
+      <feFlood flood-color="#FFB300" flood-opacity="0.85" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge>
+        <feMergeNode in="g"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="pinkglow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8" result="b"/>
+      <feFlood flood-color="#FF2D75" flood-opacity="0.9" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge>
+        <feMergeNode in="g"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <g id="palm" fill="#12022A">
+      <path d="M0,0 C1,-25 4,-52 12,-76 L20,-73 C12,-48 7,-24 6,0 Z"/>
+      <path d="M16,-75 C40,-95 70,-100 95,-92 C68,-88 42,-78 22,-64 Z"/>
+      <path d="M16,-75 C30,-105 55,-122 82,-124 C58,-112 36,-94 22,-72 Z"/>
+      <path d="M16,-75 C10,-108 18,-135 36,-152 C30,-124 24,-98 22,-74 Z"/>
+      <path d="M16,-75 C-6,-102 -30,-116 -56,-118 C-32,-104 -10,-88 4,-70 Z"/>
+      <path d="M16,-75 C-4,-92 -30,-98 -54,-92 C-32,-86 -12,-78 2,-68 Z"/>
+      <path d="M16,-75 C36,-88 62,-86 84,-76 C60,-76 38,-72 22,-66 Z"/>
+    </g>
+
+    <path id="star24" d="M0,-24 L7.05,-9.71 L22.83,-7.42 L11.41,3.71 L14.11,19.42 L0,12 L-14.11,19.42 L-11.41,3.71 L-22.83,-7.42 L-7.05,-9.71 Z"/>
+  </defs>
+
+  <!-- ===== BACKGROUND ===== -->
+  <rect x="0" y="0" width="800" height="450" fill="url(#sky)"/>
+  <circle cx="400" cy="225" r="180" fill="url(#sun)">
+    <animate attributeName="opacity" values="0.85;1;0.85" dur="4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- bintang-bintang langit -->
+  <g fill="#FFFFFF">
+    <circle cx="80" cy="40" r="1.5" opacity="0.5"/>
+    <circle cx="150" cy="95" r="1.2" opacity="0.4"/>
+    <circle cx="330" cy="35" r="1.6" opacity="0.55"/>
+    <circle cx="520" cy="28" r="1.3" opacity="0.45"/>
+    <circle cx="620" cy="55" r="1.5" opacity="0.5"/>
+    <circle cx="700" cy="115" r="1.2" opacity="0.4"/>
+    <circle cx="60" cy="155" r="1.4" opacity="0.45"/>
+    <circle cx="745" cy="165" r="1.3" opacity="0.4"/>
+    <circle cx="205" cy="130" r="1.2" opacity="0.35"/>
+    <circle cx="665" cy="150" r="1.5" opacity="0.5"/>
+  </g>
+
+  <!-- tanah + pohon palem -->
+  <rect x="0" y="444" width="800" height="6" fill="#12022A"/>
+  <use href="#palm" transform="translate(40,462)"/>
+  <use href="#palm" transform="translate(760,462) scale(-1,1)"/>
+
+  <!-- ===== ELANG ===== -->
+  <g transform="translate(400,200)">
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 -130; 0 -130; 0 14; 0 -6; 0 0; 0 0; 0 -130"
+        keyTimes="0;0.26;0.33;0.37;0.41;0.95;1"
+        dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity"
+        values="0;0;1;1;0"
+        keyTimes="0;0.26;0.34;0.95;1"
+        dur="10s" repeatCount="indefinite"/>
+      <g transform="scale(1.08)" fill="url(#gold)" filter="url(#goldglow)">
+        <path d="M10,-42 Q85,-72 165,-78 Q132,-54 106,-28 Q142,-40 178,-34 Q146,-12 116,8 Q152,8 184,30 Q148,44 112,54 Q134,74 150,100 Q104,80 62,54 Q38,48 16,42 Q12,8 10,-42 Z"/>
+        <path d="M10,-42 Q85,-72 165,-78 Q132,-54 106,-28 Q142,-40 178,-34 Q146,-12 116,8 Q152,8 184,30 Q148,44 112,54 Q134,74 150,100 Q104,80 62,54 Q38,48 16,42 Q12,8 10,-42 Z" transform="scale(-1,1)"/>
+        <path d="M0,-72 C13,-72 22,-62 22,-49 C22,-41 19,-34 15,-28 C24,-8 30,22 30,54 L17,54 L22,82 L9,66 L0,88 L-9,66 L-22,82 L-17,54 L-30,54 C-30,22 -24,-8 -15,-28 C-19,-34 -22,-41 -22,-49 C-22,-62 -13,-72 0,-72 Z"/>
+        <path d="M17,-58 L42,-52 L16,-45 Z"/>
+      </g>
+      <circle cx="7" cy="-60" r="3" fill="#150330"/>
+    </g>
+  </g>
+
+  <!-- ===== 5 BINTANG (GTA style) ===== -->
+  <g transform="translate(240,72)">
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1;1;0" keyTimes="0;0.06;0.085;0.11;0.95;1" dur="10s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="scale" values="0;0;1.35;1;1;0" keyTimes="0;0.06;0.085;0.11;0.95;1" dur="10s" repeatCount="indefinite"/>
+      <use href="#star24" fill="#FFFFFF" stroke="#150330" stroke-width="2" filter="url(#glw)"/>
+    </g>
+  </g>
+  <g transform="translate(320,72)">
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1;1;0" keyTimes="0;0.10;0.125;0.15;0.95;1" dur="10s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="scale" values="0;0;1.35;1;1;0" keyTimes="0;0.10;0.125;0.15;0.95;1" dur="10s" repeatCount="indefinite"/>
+      <use href="#star24" fill="#FFFFFF" stroke="#150330" stroke-width="2" filter="url(#glw)"/>
+    </g>
+  </g>
+  <g transform="translate(400,72)">
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1;1;0" keyTimes="0;0.14;0.165;0.19;0.95;1" dur="10s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="scale" values="0;0;1.35;1;1;0" keyTimes="0;0.14;0.165;0.19;0.95;1" dur="10s" repeatCount="indefinite"/>
+      <use href="#star24" fill="#FFFFFF" stroke="#150330" stroke-width="2" filter="url(#glw)"/>
+    </g>
+  </g>
+  <g transform="translate(480,72)">
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1;1;0" keyTimes="0;0.18;0.205;0.23;0.95;1" dur="10s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="scale" values="0;0;1.35;1;1;0" keyTimes="0;0.18;0.205;0.23;0.95;1" dur="10s" repeatCount="indefinite"/>
+      <use href="#star24" fill="#FFFFFF" stroke="#150330" stroke-width="2" filter="url(#glw)"/>
+    </g>
+  </g>
+  <g transform="translate(560,72)">
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1;1;0" keyTimes="0;0.22;0.245;0.27;0.95;1" dur="10s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="scale" values="0;0;1.35;1;1;0" keyTimes="0;0.22;0.245;0.27;0.95;1" dur="10s" repeatCount="indefinite"/>
+      <use href="#star24" fill="#FFFFFF" stroke="#150330" stroke-width="2" filter="url(#glw)"/>
+    </g>
+  </g>
+
+  <!-- ===== WELCOME TEXT ===== -->
+  <g>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.42;0.50;0.95;1" dur="10s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 16;0 16;0 0;0 0;0 16"
+        keyTimes="0;0.42;0.50;0.95;1"
+        dur="10s" repeatCount="indefinite"/>
+      <text x="400" y="330" text-anchor="middle"
+        font-family="Impact, 'Arial Black', 'Arial Bold', sans-serif"
+        font-size="21" letter-spacing="7" fill="#FFFFFF" filter="url(#glw)">WELCOME TO MY GITHUB PROFILE</text>
+    </g>
+  </g>
+
+  <!-- ===== NAMA (slam) ===== -->
+  <g transform="translate(400,398)">
+    <g>
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.56;0.63;0.95;1" dur="10s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="scale"
+          values="1.55;1.55;0.94;1;1;1.55"
+          keyTimes="0;0.56;0.60;0.64;0.95;1"
+          dur="10s" repeatCount="indefinite"/>
+        <text x="0" y="0" text-anchor="middle"
+          font-family="Impact, 'Arial Black', 'Arial Bold', sans-serif"
+          font-size="56" letter-spacing="4"
+          fill="url(#chrome)" stroke="#150330" stroke-width="3"
+          paint-order="stroke fill"
+          filter="url(#pinkglow)">KATON BAGASKORO</text>
+      </g>
+    </g>
+  </g>
+</svg>
