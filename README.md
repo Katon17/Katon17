@@ -4,18 +4,26 @@
 
 **Porting game ke Linux & bikin aplikasi native yang ringan.** 🐧
 
-[🌐 visit my website](https://katonbagaskoro.netlify.app) · [▶️ YouTube @KabakoNT](https://www.youtube.com/@KabakoNT) · [📸 Instagram](https://www.instagram.com/katonbagaskoro_17/) · [🎵 TikTok](https://www.tiktok.com/@katonbagaskoro.17) · [💬 Discord](https://discord.gg/hkHXeuPsz)
+<p align="center">
+  <a href="https://katonbagaskoro.netlify.app"><img alt="Website" src="https://img.shields.io/badge/Website-katonbagaskoro.netlify.app-FF7A00?style=for-the-badge&logo=netlify&logoColor=white"></a>
+  <a href="https://www.youtube.com/@KabakoNT"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-KabakoNT-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="https://www.instagram.com/katonbagaskoro_17/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-katonbagaskoro__17-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://www.tiktok.com/@katonbagaskoro.17"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-katonbagaskoro.17-000000?style=for-the-badge&logo=tiktok&logoColor=white"></a>
+  <a href="https://discord.gg/hkHXeuPsz"><img alt="Discord" src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
+</p>
 
-![Tentang saya](./assets/hdr-about.svg)
+## Tentang Saya
 
 - 🎮 **Fokus:** port native game Xbox/PC ke Linux — tanpa emulator, jalan beneran
 - 🛠️ **Juga bikin:** aplikasi GUI ringan untuk Linux (GTK3 & Tk, tanpa Electron)
 - 🏆 **Achievement:** Starstruck · Pair Extraordinaire · Pull Shark
 - 📍 **Asal:** Semarang, Indonesia
 
-![Statistik](./assets/stats.svg)
+## Statistik
 
-![Proyek saya](./assets/hdr-projects.svg)
+![Statistik GitHub Katon Bagaskoro](./assets/stats.svg)
+
+## Proyek
 
 | Proyek | Penjelasan | Bahasa |
 | --- | --- | --- |
@@ -28,11 +36,23 @@
 | [kabatask-python-linux](https://github.com/Katon17/kabatask-python-linux) ⭐ 1 | Manager task ringan untuk laptop lama | `Python` |
 | [pvz-native-python-linux](https://github.com/Katon17/pvz-native-python-linux) ⭐ 1 | Plants vs. Zombies native untuk Linux | `Python` |
 
-![Tech stack](./assets/hdr-stack.svg)
+## Tech Stack
 
-![Stack](./assets/stack.svg)
+<p align="center">
+  <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=000000">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
+  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+  <br>
+  <img alt="GTK3" src="https://img.shields.io/badge/GTK3-FF0000?style=for-the-badge&logo=gtk&logoColor=white">
+  <img alt="Vulkan" src="https://img.shields.io/badge/Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white">
+  <img alt="SDL3" src="https://img.shields.io/badge/SDL3-3A4A6B?style=for-the-badge">
+  <img alt="Tk" src="https://img.shields.io/badge/Tk-2E5C8A?style=for-the-badge">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+</p>
 
-![Divider](./assets/divider.svg)
+---
 
 ### 🌐 visit my website
 
