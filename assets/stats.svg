@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 372" width="800" height="372">
-<!-- stats FLAT github-palette — angka manual: stars 72, repos 9, followers 5, contributions 171 -->
+<!-- stats FLAT github-palette — angka manual: auto-update via .github/update_stats.py (ids: stat-*, bar-*, pct-*) -->
 <rect width="800" height="372" rx="6" fill="#010409" stroke="#30363d" stroke-width="1"/>
 
   <g transform="translate(117,36)" opacity="0">
     <path d="M13 1 L16.6 8.3 L24.5 9.5 L18.8 15.1 L20.1 23 L13 19.2 L5.9 23 L7.2 15.1 L1.5 9.5 L9.4 8.3 Z" fill="#8B949E"/>
     <animate attributeName="opacity" values="0;1" begin="0.15s" dur="0.5s" fill="freeze"/>
   </g>
-  <text x="130" y="112" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#E6EDF3" opacity="0">72
+  <text id="stat-stars" x="130" y="112" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#E6EDF3" opacity="0">72
     <animate attributeName="opacity" values="0;1" begin="0.25s" dur="0.5s" fill="freeze"/>
   </text>
   <text x="130" y="136" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.5" fill="#8B949E" opacity="0">STARS
@@ -16,17 +16,17 @@
     <g stroke="#8B949E" stroke-width="2" fill="none"><rect x="2" y="5" width="22" height="17" rx="3"/><path d="M2 10 H24"/></g><circle cx="8" cy="7.5" r="1.5" fill="#8B949E"/><circle cx="14" cy="7.5" r="1.5" fill="#8B949E"/>
     <animate attributeName="opacity" values="0;1" begin="0.29s" dur="0.5s" fill="freeze"/>
   </g>
-  <text x="310" y="112" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#E6EDF3" opacity="0">9
+  <text id="stat-repos" x="310" y="112" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#E6EDF3" opacity="0">9
     <animate attributeName="opacity" values="0;1" begin="0.39s" dur="0.5s" fill="freeze"/>
   </text>
-  <text x="310" y="136" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.5" fill="#8B949E" opacity="0">REPO
+  <text x="310" y="136" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.5" fill="#8B949E" opacity="0">REPOS
     <animate attributeName="opacity" values="0;1" begin="0.49s" dur="0.5s" fill="freeze"/>
   </text>
   <g transform="translate(477,36)" opacity="0">
     <g fill="#8B949E"><circle cx="9" cy="7" r="5.5"/><path d="M1 21 a8 8 0 0 1 16 0 z"/><circle cx="19" cy="9" r="4" opacity="0.65"/><path d="M14 21 a7 7 0 0 1 12 0 z" opacity="0.65"/></g>
     <animate attributeName="opacity" values="0;1" begin="0.43s" dur="0.5s" fill="freeze"/>
   </g>
-  <text x="490" y="112" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#E6EDF3" opacity="0">5
+  <text id="stat-followers" x="490" y="112" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#E6EDF3" opacity="0">7
     <animate attributeName="opacity" values="0;1" begin="0.53s" dur="0.5s" fill="freeze"/>
   </text>
   <text x="490" y="136" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.5" fill="#8B949E" opacity="0">FOLLOWERS
@@ -36,7 +36,7 @@
     <path d="M14 1 L4 14 L11 14 L9 25 L20 11 L13 11 Z" fill="#8B949E"/>
     <animate attributeName="opacity" values="0;1" begin="0.57s" dur="0.5s" fill="freeze"/>
   </g>
-  <text x="670" y="112" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#E6EDF3" opacity="0">171
+  <text id="stat-contributions" x="670" y="112" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#E6EDF3" opacity="0">174
     <animate attributeName="opacity" values="0;1" begin="0.67s" dur="0.5s" fill="freeze"/>
   </text>
   <text x="670" y="136" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.5" fill="#8B949E" opacity="0">CONTRIBUTIONS
@@ -47,26 +47,26 @@
 
   <text x="48" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#E6EDF3">C++</text>
   <rect x="150" y="199" width="540" height="9" rx="4.5" fill="#21262d"/>
-  <rect x="150" y="199" width="202" height="9" rx="4.5" fill="#FF7A00">
-    <animate attributeName="width" values="0;202" begin="0.75s" dur="0.8s" fill="freeze"/>
+  <rect id="bar-cpp" x="150" y="199" width="203" height="9" rx="4.5" fill="#FF7A00">
+    <animate attributeName="width" values="0;203" begin="0.75s" dur="0.8s" fill="freeze"/>
   </rect>
-  <text x="712" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">37%</text>
+  <text id="pct-cpp" x="712" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">38%</text>
   <text x="48" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#E6EDF3">C</text>
   <rect x="150" y="239" width="540" height="9" rx="4.5" fill="#21262d"/>
-  <rect x="150" y="239" width="135" height="9" rx="4.5" fill="#FF7A00">
+  <rect id="bar-c" x="150" y="239" width="135" height="9" rx="4.5" fill="#FF7A00">
     <animate attributeName="width" values="0;135" begin="0.93s" dur="0.8s" fill="freeze"/>
   </rect>
-  <text x="712" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">25%</text>
+  <text id="pct-c" x="712" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">25%</text>
   <text x="48" y="288" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#E6EDF3">Python</text>
   <rect x="150" y="279" width="540" height="9" rx="4.5" fill="#21262d"/>
-  <rect x="150" y="279" width="135" height="9" rx="4.5" fill="#FF7A00">
+  <rect id="bar-py" x="150" y="279" width="135" height="9" rx="4.5" fill="#FF7A00">
     <animate attributeName="width" values="0;135" begin="1.11s" dur="0.8s" fill="freeze"/>
   </rect>
-  <text x="712" y="288" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">25%</text>
+  <text id="pct-py" x="712" y="288" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">25%</text>
   <text x="48" y="328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#E6EDF3">Go</text>
   <rect x="150" y="319" width="540" height="9" rx="4.5" fill="#21262d"/>
-  <rect x="150" y="319" width="68" height="9" rx="4.5" fill="#FF7A00">
+  <rect id="bar-go" x="150" y="319" width="68" height="9" rx="4.5" fill="#FF7A00">
     <animate attributeName="width" values="0;68" begin="1.29s" dur="0.8s" fill="freeze"/>
   </rect>
-  <text x="712" y="328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">13%</text>
+  <text id="pct-go" x="712" y="328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#8B949E">13%</text>
 </svg>

@@ -23,19 +23,6 @@
 
 ![Katon Bagaskoro's GitHub statistics](./assets/stats.svg)
 
-## Projects
-
-| Project | Description | Language |
-| --- | --- | --- |
-| [nfsmw-linux](https://github.com/Katon17/nfsmw-linux) ⭐ 29 | Native Linux (x86_64) port of Need for Speed: Most Wanted Black Edition (2005, Xbox) | `C++` |
-| [obrol-wa-linux](https://github.com/Katon17/obrol-wa-linux) ⭐ 19 | Truly native, super lightweight WhatsApp client for Linux (GTK3 + Go) — no Electron, no browser | `Go` |
-| [black-linux](https://github.com/Katon17/black-linux) ⭐ 14 | Native Linux port of Black (Xbox, 2006) — Vulkan + SDL3 | `C++` |
-| [barnyard-linux](https://github.com/Katon17/barnyard-linux) ⭐ 2 | Unofficial native Linux port of Barnyard | `C++` |
-| [kabatask-c-linux](https://github.com/Katon17/kabatask-c-linux) ⭐ 2 | Super lightweight task manager — C11 + Tk statistics | `C` |
-| [pvz-native-c-linux](https://github.com/Katon17/pvz-native-c-linux) ⭐ 2 | Native Linux launcher for Plants vs. Zombies GOTY, pure C | `C` |
-| [kabatask-python-linux](https://github.com/Katon17/kabatask-python-linux) ⭐ 1 | Lightweight task manager for old laptops | `Python` |
-| [pvz-native-python-linux](https://github.com/Katon17/pvz-native-python-linux) ⭐ 1 | Plants vs. Zombies native for Linux | `Python` |
-
 ## Tech Stack
 
 <p align="center">
