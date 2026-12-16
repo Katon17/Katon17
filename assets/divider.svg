@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 48" width="800" height="48">
+<defs>
+  <linearGradient id="sunset" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#B01B6E"/><stop offset="55%" stop-color="#E8451E"/><stop offset="100%" stop-color="#FF7A00"/>
+  </linearGradient>
+  <linearGradient id="sunsetV" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A00"/><stop offset="100%" stop-color="#B01B6E"/>
+  </linearGradient>
+  <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/><stop offset="28%" stop-color="#EDEFF5"/>
+    <stop offset="47%" stop-color="#AEB6C6"/><stop offset="56%" stop-color="#FFFFFF">
+      <animate attributeName="offset" values="0.50;0.66;0.50" dur="4.5s" repeatCount="indefinite"/>
+    </stop>
+    <stop offset="72%" stop-color="#8791A6"/><stop offset="100%" stop-color="#D7DCE6"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#FF7A00"/><stop offset="50%" stop-color="#FF6EC7"/><stop offset="100%" stop-color="#B01B6E"/>
+  </linearGradient>
+  <linearGradient id="barfill" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#B01B6E"/><stop offset="100%" stop-color="#FF7A00"/>
+  </linearGradient>
+</defs>
+<rect x="40" y="23" width="720" height="2.2" fill="url(#sunset)" opacity="0.7"/>
+<path d="M400.0,15.0L402.3,20.8L408.6,21.2L403.8,25.2L405.3,31.3L400.0,28.0L394.7,31.3L396.2,25.2L391.4,21.2L397.7,20.8Z" fill="#FFD98A"/>
+<circle r="4.5" fill="#FFFFFF" opacity="0.95">
+  <animate attributeName="cx" values="40;760" dur="3.2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.92;1" dur="3.2s" repeatCount="indefinite"/>
+</circle>
+<circle r="10" fill="#FFFFFF" opacity="0.25">
+  <animate attributeName="cx" values="40;760" dur="3.2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;0.3;0.3;0" keyTimes="0;0.08;0.92;1" dur="3.2s" repeatCount="indefinite"/>
+</circle>
+</svg>

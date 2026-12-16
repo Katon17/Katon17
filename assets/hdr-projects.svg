@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 96" width="800" height="96">
+<defs>
+  <linearGradient id="sunset" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#B01B6E"/><stop offset="55%" stop-color="#E8451E"/><stop offset="100%" stop-color="#FF7A00"/>
+  </linearGradient>
+  <linearGradient id="sunsetV" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF7A00"/><stop offset="100%" stop-color="#B01B6E"/>
+  </linearGradient>
+  <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/><stop offset="28%" stop-color="#EDEFF5"/>
+    <stop offset="47%" stop-color="#AEB6C6"/><stop offset="56%" stop-color="#FFFFFF">
+      <animate attributeName="offset" values="0.50;0.66;0.50" dur="4.5s" repeatCount="indefinite"/>
+    </stop>
+    <stop offset="72%" stop-color="#8791A6"/><stop offset="100%" stop-color="#D7DCE6"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#FF7A00"/><stop offset="50%" stop-color="#FF6EC7"/><stop offset="100%" stop-color="#B01B6E"/>
+  </linearGradient>
+  <linearGradient id="barfill" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#B01B6E"/><stop offset="100%" stop-color="#FF7A00"/>
+  </linearGradient>
+</defs>
+<rect width="800" height="96" rx="12" fill="#0D0221" opacity="0.92"/>
+<rect x="1" y="1" width="798" height="94" rx="11" fill="none" stroke="url(#edge)" stroke-width="2" opacity="0.8"/>
+<text x="400" y="50" text-anchor="middle" font-family="Impact, 'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="30" letter-spacing="8" fill="url(#chrome)" stroke="#0B0B12" stroke-width="0.9" paint-order="stroke"
+  transform="translate(0,12)">
+  <animateTransform attributeName="transform" type="translate" values="0 12;0 0" begin="0.2s" dur="0.8s" fill="freeze"/>
+  <animate attributeName="letter-spacing" values="8;6.6;8" dur="4s" repeatCount="indefinite"/>
+  PROYEK SAYA
+</text>
+<text x="400" y="76" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" letter-spacing="4" fill="#C9B8E8"
+  transform="translate(0,8)">
+  <animateTransform attributeName="transform" type="translate" values="0 8;0 0" begin="0.45s" dur="0.8s" fill="freeze"/>
+  PORTING GAME &amp; APLIKASI LINUX
+</text>
+
+  <g opacity="0.9">
+    <path d="M96.0,37.0L98.8,44.1L106.5,44.6L100.6,49.5L102.5,56.9L96.0,52.8L89.5,56.9L91.4,49.5L85.5,44.6L93.2,44.1Z" fill="#FFD98A">
+      <animateTransform attributeName="transform" type="scale" values="0.7;1.15;0.7" additive="sum" begin="0.0ss" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;1;0.5" begin="0.0ss" dur="2.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g opacity="0.9">
+    <path d="M704.0,37.0L706.8,44.1L714.5,44.6L708.6,49.5L710.5,56.9L704.0,52.8L697.5,56.9L699.4,49.5L693.5,44.6L701.2,44.1Z" fill="#FFD98A">
+      <animateTransform attributeName="transform" type="scale" values="0.7;1.15;0.7" additive="sum" begin="0.8ss" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;1;0.5" begin="0.8ss" dur="2.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>
